@@ -93,6 +93,12 @@ const translations = {
     pricingTitle: "Simple, Transparent Pricing",
     pricingSubtitle: "Everything you need to transform your restaurant's menu experience",
     launchPrice: "Launch Price",
+    basicPlan: "Basic",
+    premiumPlan: "Premium",
+    recommended: "Recommended",
+    tableManagement: "Table management (up to 30 tables)",
+    dineInOrdering: "Dine-in ordering",
+    kitchenDisplaySystem: "Kitchen display system",
     perMonth: "per month",
     unlimitedMenus: "Unlimited menus",
     swipeableTemplates: "3 swipeable, social-style templates",
@@ -187,6 +193,12 @@ const translations = {
     pricingTitle: "Precios Simples y Transparentes",
     pricingSubtitle: "Todo lo que necesitas para transformar la experiencia del menú de tu restaurante",
     launchPrice: "Precio de Lanzamiento",
+    basicPlan: "Básico",
+    premiumPlan: "Premium",
+    recommended: "Recomendado",
+    tableManagement: "Gestión de mesas (hasta 30 mesas)",
+    dineInOrdering: "Pedidos en el lugar",
+    kitchenDisplaySystem: "Sistema de pantalla de cocina",
     perMonth: "por mes",
     unlimitedMenus: "Menús ilimitados",
     swipeableTemplates: "3 plantillas deslizables estilo redes sociales",
@@ -285,6 +297,12 @@ const translations = {
     pricingTitle: "Tarifs Simples et Transparents",
     pricingSubtitle: "Tout ce dont vous avez besoin pour transformer l'expérience du menu de votre restaurant",
     launchPrice: "Prix de Lancement",
+    basicPlan: "Basique",
+    premiumPlan: "Premium",
+    recommended: "Recommandé",
+    tableManagement: "Gestion des tables (jusqu'à 30 tables)",
+    dineInOrdering: "Commandes sur place",
+    kitchenDisplaySystem: "Système d'écran de cuisine",
     perMonth: "par mois",
     unlimitedMenus: "Menus illimités",
     swipeableTemplates: "3 modèles glissables style réseaux sociaux",
@@ -377,6 +395,12 @@ const translations = {
     pricingTitle: "أسعار بسيطة وشفافة",
     pricingSubtitle: "كل ما تحتاجه لتحويل تجربة قائمة مطعمك",
     launchPrice: "سعر الإطلاق",
+    basicPlan: "أساسي",
+    premiumPlan: "بريميوم",
+    recommended: "موصى به",
+    tableManagement: "إدارة الطاولات (حتى 30 طاولة)",
+    dineInOrdering: "الطلبات في المكان",
+    kitchenDisplaySystem: "نظام شاشة المطبخ",
     perMonth: "في الشهر",
     unlimitedMenus: "قوائم غير محدودة",
     swipeableTemplates: "3 قوالب قابلة للتمرير بأسلوب اجتماعي",
@@ -472,6 +496,12 @@ const translations = {
     pricingTitle: "Preços Simples e Transparentes",
     pricingSubtitle: "Tudo que você precisa para transformar a experiência do cardápio do seu restaurante",
     launchPrice: "Preço de Lançamento",
+    basicPlan: "Básico",
+    premiumPlan: "Premium",
+    recommended: "Recomendado",
+    tableManagement: "Gestão de mesas (até 30 mesas)",
+    dineInOrdering: "Pedidos presenciais",
+    kitchenDisplaySystem: "Sistema de tela de cozinha",
     perMonth: "por mês",
     unlimitedMenus: "Cardápios ilimitados",
     swipeableTemplates: "3 modelos deslizáveis estilo redes sociais",
@@ -569,6 +599,12 @@ const translations = {
     pricingTitle: "Einfache, Transparente Preise",
     pricingSubtitle: "Alles was Sie brauchen, um das Menü-Erlebnis Ihres Restaurants zu transformieren",
     launchPrice: "Launch-Preis",
+    basicPlan: "Basis",
+    premiumPlan: "Premium",
+    recommended: "Empfohlen",
+    tableManagement: "Tischverwaltung (bis zu 30 Tische)",
+    dineInOrdering: "Vor-Ort-Bestellungen",
+    kitchenDisplaySystem: "Küchendisplay-System",
     perMonth: "pro Monat",
     unlimitedMenus: "Unbegrenzte Menüs",
     swipeableTemplates: "3 wischbare Social-Media-Style-Vorlagen",
@@ -978,56 +1014,128 @@ export default function MorcelLanding() {
           <h2 className={`${delaGothicOne.className} text-3xl md:text-4xl text-gray-900 mb-4`}>{t.pricingTitle}</h2>
           <p className={`${chivo.className} text-xl text-gray-600 mb-12`}>{t.pricingSubtitle}</p>
 
-          <Card className="max-w-md mx-auto bg-white border-2 border-purple-200 shadow-lg">
-            <div className="p-8 text-center">
-              <div className={`${chivo.className} text-lg font-semibold text-purple-600 mb-3`}>
-                Start with a 21 day free trial!
+          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto items-start">
+            {/* Basic Plan */}
+            <Card className="bg-white border-2 border-purple-200 shadow-lg">
+              <div className="p-8 text-center">
+                <div className={`${chivo.className} text-lg font-semibold text-purple-600 mb-3`}>
+                  Start with a 21 day free trial!
+                </div>
+                <div className={`${delaGothicOne.className} text-2xl text-gray-900 mb-4`}>{t.basicPlan}</div>
+
+                <div className="mb-6">
+                  <div className={`${delaGothicOne.className} text-5xl text-gray-900 mb-2`}>$10</div>
+                  <div className={`${chivo.className} text-gray-600`}>{t.perMonth}</div>
+                </div>
+
+                <ul className="space-y-4 mb-8 text-left">
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.unlimitedMenus}</span>
+                  </li>
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.swipeableTemplates}</span>
+                  </li>
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.photoTagsDescriptions}</span>
+                  </li>
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.multiLanguageSupport}</span>
+                  </li>
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.mobileFirstNoApp}</span>
+                  </li>
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.instantQRGeneration}</span>
+                  </li>
+                </ul>
+
+                <Link href="https://morcel.ai">
+                  <Button
+                    className={`${chivo.className} w-full bg-purple-600 hover:bg-purple-700 text-white py-3 rounded-full text-lg mb-4`}
+                  >
+                    {t.buildYourMenu}
+                  </Button>
+                </Link>
+
+                <p className={`${chivo.className} text-sm text-gray-500`}>{t.noSetupFees}</p>
               </div>
-              <Badge className={`${chivo.className} bg-orange-100 text-orange-600 mb-4`}>{t.launchPrice}</Badge>
+            </Card>
 
-              <div className="mb-6">
-                <div className={`${delaGothicOne.className} text-5xl text-gray-900 mb-2`}>$10</div>
-                <div className={`${chivo.className} text-gray-600`}>{t.perMonth}</div>
+            {/* Premium Plan */}
+            <Card className="relative bg-white border-2 border-purple-600 shadow-xl">
+              <Badge
+                className={`${chivo.className} absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-purple-600 text-white`}
+              >
+                {t.recommended}
+              </Badge>
+              <div className="p-8 text-center">
+                <div className={`${chivo.className} text-lg font-semibold text-purple-600 mb-3`}>
+                  Start with a 21 day free trial!
+                </div>
+                <div className={`${delaGothicOne.className} text-2xl text-gray-900 mb-4`}>{t.premiumPlan}</div>
+
+                <div className="mb-6">
+                  <div className={`${delaGothicOne.className} text-5xl text-gray-900 mb-2`}>$20</div>
+                  <div className={`${chivo.className} text-gray-600`}>{t.perMonth}</div>
+                </div>
+
+                <ul className="space-y-4 mb-8 text-left">
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.unlimitedMenus}</span>
+                  </li>
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.swipeableTemplates}</span>
+                  </li>
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.photoTagsDescriptions}</span>
+                  </li>
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.multiLanguageSupport}</span>
+                  </li>
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.mobileFirstNoApp}</span>
+                  </li>
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.instantQRGeneration}</span>
+                  </li>
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.tableManagement}</span>
+                  </li>
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.dineInOrdering}</span>
+                  </li>
+                  <li className={`${chivo.className} flex items-center text-gray-700`}>
+                    <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
+                    <span>{t.kitchenDisplaySystem}</span>
+                  </li>
+                </ul>
+
+                <Link href="https://morcel.ai">
+                  <Button
+                    className={`${chivo.className} w-full bg-purple-600 hover:bg-purple-700 text-white py-3 rounded-full text-lg mb-4`}
+                  >
+                    {t.buildYourMenu}
+                  </Button>
+                </Link>
+
+                <p className={`${chivo.className} text-sm text-gray-500`}>{t.noSetupFees}</p>
               </div>
-
-              <ul className="space-y-4 mb-8 text-left">
-                <li className={`${chivo.className} flex items-center text-gray-700`}>
-                  <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
-                  <span>{t.unlimitedMenus}</span>
-                </li>
-                <li className={`${chivo.className} flex items-center text-gray-700`}>
-                  <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
-                  <span>{t.swipeableTemplates}</span>
-                </li>
-                <li className={`${chivo.className} flex items-center text-gray-700`}>
-                  <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
-                  <span>{t.photoTagsDescriptions}</span>
-                </li>
-                <li className={`${chivo.className} flex items-center text-gray-700`}>
-                  <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
-                  <span>{t.multiLanguageSupport}</span>
-                </li>
-                <li className={`${chivo.className} flex items-center text-gray-700`}>
-                  <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
-                  <span>{t.mobileFirstNoApp}</span>
-                </li>
-                <li className={`${chivo.className} flex items-center text-gray-700`}>
-                  <CheckCircle className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
-                  <span>{t.instantQRGeneration}</span>
-                </li>
-              </ul>
-
-              <Link href="https://morcel.ai">
-                <Button
-                  className={`${chivo.className} w-full bg-purple-600 hover:bg-purple-700 text-white py-3 rounded-full text-lg mb-4`}
-                >
-                  {t.buildYourMenu}
-                </Button>
-              </Link>
-
-              <p className={`${chivo.className} text-sm text-gray-500`}>{t.noSetupFees}</p>
-            </div>
-          </Card>
+            </Card>
+          </div>
         </div>
       </section>
 
