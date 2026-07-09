@@ -6,6 +6,7 @@ import "./globals.css"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.morcel.app/"),
   title: "Morcel - Turn Your Menu Into a Social Media Feed",
   description:
     "Transform your restaurant menu into Instagram-style browsing with QR codes. Mobile-first, social-style menus with 3 templates and multi-language support.",
